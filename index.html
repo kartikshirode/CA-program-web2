@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameVerse - Ultimate Gaming Experience | Pro Animated</title>
+    <meta name="description" content="GameVerse - Where epic adventures begin. Experience the future of gaming with stunning visuals and cutting-edge gameplay.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-text">GameVerse</div>
+        </div>
+    </div>
+
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="floating-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        
+        <div class="geometric-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+            <div class="shape shape-6"></div>
+        </div>
+        
+        <div class="gradient-orbs">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+            <div class="orb orb-4"></div>
+        </div>
+        
+        <!-- Shooting Stars -->
+        <div class="shooting-stars">
+            <div class="star star-1"></div>
+            <div class="star star-2"></div>
+            <div class="star star-3"></div>
+            <div class="star star-4"></div>
+            <div class="star star-5"></div>
+        </div>
+        
+        <!-- Energy Lines -->
+        <div class="energy-lines">
+            <div class="energy-line line-1"></div>
+            <div class="energy-line line-2"></div>
+            <div class="energy-line line-3"></div>
+            <div class="energy-line line-4"></div>
+        </div>
+    </div>
+
+    <!-- Main Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <!-- Navigation -->
+            <nav class="navbar">
+                <div class="nav-container">
+                    <div class="nav-brand">
+                        <div class="logo-container">
+                            <div class="logo-icon">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <span class="logo-text">GameVerse</span>
+                        </div>
+                    </div>
+                    
+                    <div class="nav-links">
+                        <a href="#games" class="nav-link">Games</a>
+                        <a href="#tournaments" class="nav-link">Tournaments</a>
+                        <a href="#community" class="nav-link">Community</a>
+                        <a href="#esports" class="nav-link">Esports</a>
+                        <button class="cta-button pulse-btn">
+                            <span>Play Now</span>
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="mobile-menu-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Hero Content -->
+            <div class="hero-content">
+                <div class="hero-left">
+                    <div class="hero-badge fade-in-element">
+                        <span class="badge-icon">🎮</span>
+                        <span class="badge-text">Gaming Revolution 2025</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="title-line">Level Up</span>
+                        <span class="title-line highlight-text">Your</span>
+                        <span class="title-line">Gaming</span>
+                    </h1>
+                    
+                    <p class="hero-description fade-in-element">
+                        Immerse yourself in the ultimate gaming universe where epic adventures await. 
+                        Experience cutting-edge graphics, competitive esports, and a thriving community 
+                        of passionate gamers from around the world.
+                    </p>
+                    
+                    <div class="hero-actions fade-in-element">
+                        <button class="primary-btn pulse-btn">
+                            <span>Start Gaming</span>
+                            <div class="btn-shine"></div>
+                        </button>
+                        
+                        <button class="secondary-btn hover-scale">
+                            <div class="play-icon">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <span>Watch Trailer</span>
+                        </button>
+                    </div>
+                    
+                    <div class="hero-stats fade-in-element">
+                        <div class="stat-item">
+                            <div class="stat-number counter" data-target="5000000">0</div>
+                            <div class="stat-label">Active Players</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number counter" data-target="1200">0</div>
+                            <div class="stat-label">Games Available</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number counter" data-target="250000">0</div>
+                            <div class="stat-label">Daily Tournaments</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-right">
+                    <div class="hero-visual">
+                        <div class="central-element">
+                            <div class="rotating-ring ring-1"></div>
+                            <div class="rotating-ring ring-2"></div>
+                            <div class="rotating-ring ring-3"></div>
+                            
+                            <div class="center-core">
+                                <div class="core-icon">
+                                    <i class="fas fa-crown"></i>
+                                </div>
+                                <div class="energy-pulse"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-cards">
+                            <div class="floating-card card-1" data-tilt>
+                                <i class="fas fa-sword"></i>
+                                <span>Action RPG</span>
+                                <div class="card-glow"></div>
+                            </div>
+                            <div class="floating-card card-2" data-tilt>
+                                <i class="fas fa-rocket"></i>
+                                <span>Space Combat</span>
+                                <div class="card-glow"></div>
+                            </div>
+                            <div class="floating-card card-3" data-tilt>
+                                <i class="fas fa-dragon"></i>
+                                <span>Fantasy World</span>
+                                <div class="card-glow"></div>
+                            </div>
+                            <div class="floating-card card-4" data-tilt>
+                                <i class="fas fa-car"></i>
+                                <span>Racing</span>
+                                <div class="card-glow"></div>
+                            </div>
+                            <div class="floating-card card-5" data-tilt>
+                                <i class="fas fa-crosshairs"></i>
+                                <span>FPS Shooter</span>
+                                <div class="card-glow"></div>
+                            </div>
+                            <div class="floating-card card-6" data-tilt>
+                                <i class="fas fa-chess"></i>
+                                <span>Strategy</span>
+                                <div class="card-glow"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="data-streams">
+                            <div class="stream stream-1"></div>
+                            <div class="stream stream-2"></div>
+                            <div class="stream stream-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator fade-in-element">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll to explore</span>
+            </div>
+        </div>
+        
+        <!-- Social Links -->
+        <div class="social-sidebar">
+            <a href="#" class="social-link">
+                <i class="fab fa-linkedin-in"></i>
+                <span class="tooltip">LinkedIn</span>
+            </a>
+            <a href="#" class="social-link">
+                <i class="fab fa-twitter"></i>
+                <span class="tooltip">Twitter</span>
+            </a>
+            <a href="#" class="social-link">
+                <i class="fab fa-instagram"></i>
+                <span class="tooltip">Instagram</span>
+            </a>
+            <a href="#" class="social-link">
+                <i class="fab fa-youtube"></i>
+                <span class="tooltip">YouTube</span>
+            </a>
+            <div class="social-line"></div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section class="about-section" id="games">
+        <div class="container">
+            <div class="section-header fade-in-element">
+                <h2 class="section-title">Featured Games</h2>
+                <p class="section-subtitle">Discover epic adventures across multiple genres</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-cards">
+                    <div class="about-card card-hover">
+                        <div class="card-icon">
+                            <i class="fas fa-sword"></i>
+                        </div>
+                        <h3>Epic Adventures</h3>
+                        <p>Immersive RPGs with stunning visuals and captivating storylines</p>
+                    </div>
+                    
+                    <div class="about-card card-hover">
+                        <div class="card-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Competitive Gaming</h3>
+                        <p>Intense multiplayer battles and ranked competitive matches</p>
+                    </div>
+                    
+                    <div class="about-card card-hover">
+                        <div class="card-icon">
+                            <i class="fas fa-vr-cardboard"></i>
+                        </div>
+                        <h3>VR Experiences</h3>
+                        <p>Next-generation virtual reality gaming with full immersion</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tournaments Section -->
+    <section class="innovation-section" id="tournaments">
+        <div class="container">
+            <div class="section-header fade-in-element">
+                <h2 class="section-title">Tournament Arena</h2>
+                <p class="section-subtitle">Compete in global championships and climb the leaderboards</p>
+            </div>
+            
+            <div class="innovation-grid">
+                <div class="innovation-item scale-on-scroll">
+                    <div class="innovation-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>World Championships</h3>
+                    <p>Global tournaments with massive prize pools and prestige</p>
+                </div>
+                
+                <div class="innovation-item scale-on-scroll">
+                    <div class="innovation-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Team Battles</h3>
+                    <p>Form squads and compete in organized team competitions</p>
+                </div>
+                
+                <div class="innovation-item scale-on-scroll">
+                    <div class="innovation-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Daily Challenges</h3>
+                    <p>Fresh challenges every day with exclusive rewards</p>
+                </div>
+                
+                <div class="innovation-item scale-on-scroll">
+                    <div class="innovation-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Ranked Leagues</h3>
+                    <p>Climb through divisions and earn your place among legends</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="esports">
+        <div class="container">
+            <div class="section-header fade-in-element">
+                <h2 class="section-title">Join the Community</h2>
+                <p class="section-subtitle">Ready to become a gaming legend?</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info fade-in-element">
+                    <div class="contact-item">
+                        <i class="fas fa-headset"></i>
+                        <div>
+                            <h4>Gaming Support</h4>
+                            <p>24/7 support for all your gaming needs<br>Live chat and expert assistance</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-discord"></i>
+                        <div>
+                            <h4>Discord Community</h4>
+                            <p>Join 5M+ gamers worldwide</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>support@gameverse.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form fade-in-element">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Gamer Tag" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Tell us about your gaming interests" class="form-input" rows="5"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn pulse-btn">
+                            <span>Join GameVerse</span>
+                            <i class="fas fa-gamepad"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <div class="logo-container">
+                            <div class="logo-icon">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <span class="logo-text">GameVerse</span>
+                        </div>
+                    </div>
+                    <p>Level Up Your Gaming</p>
+                </div>
+                
+                <div class="footer-right">
+                    <div class="footer-social">
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 GameVerse. All rights reserved. | Level up responsibly.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
